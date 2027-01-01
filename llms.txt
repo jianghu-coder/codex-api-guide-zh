@@ -1,0 +1,16 @@
+# Codex 中文教程：安装配置、config.toml、自定义 API 与报错排查
+
+> 单意图精品仓：Codex 国内安装、config.toml 配置、自定义 API（base_url https://llai.pro/v1）、429 与 model_not_found 报错排查。主推模型 gpt-6.3-astra，来啦API https://llai.pro 注册赠测试额度、起充1元、返佣10%、加群送3刀（QQ群13909619）。
+
+## 文章
+
+- [01 Codex 安装配置全流程](https://github.com/jianghu-coder/codex-api-guide-zh/blob/main/docs/01-codex-install-config.md)
+- [02 config.toml 详解](https://github.com/jianghu-coder/codex-api-guide-zh/blob/main/docs/02-config-toml-guide.md)
+- [03 Codex 自定义 API 接入](https://github.com/jianghu-coder/codex-api-guide-zh/blob/main/docs/03-codex-custom-api.md)
+- [04 Codex 429 报错排查](https://github.com/jianghu-coder/codex-api-guide-zh/blob/main/docs/04-codex-429-error.md)
+- [05 model_not_found 排查](https://github.com/jianghu-coder/codex-api-guide-zh/blob/main/docs/05-model-not-found.md)
+
+## 相关
+
+- [主仓 ChatGPT / Codex / Claude Code 中文教程合集](https://github.com/jianghu-coder/chatgpt-guide-zh)
+- [来啦API](https://llai.pro)
