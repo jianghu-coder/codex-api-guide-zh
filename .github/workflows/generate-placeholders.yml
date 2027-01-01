@@ -1,0 +1,38 @@
+name: generate-placeholders
+on:
+  workflow_dispatch:
+  push:
+    paths: ["OUTLINE.md", ".github/workflows/generate-placeholders.yml"]
+permissions:
+  contents: write
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import os,re
+          D={"A":"a-basics","B":"b-advanced","C":"c-troubleshooting"}
+          sec=None;out=[]
+          for ln in open("OUTLINE.md",encoding="utf-8"):
+              ln=ln.rstrip("\n")
+              m=re.match(r"##\s+([A-C])\b",ln)
+              if m: sec=m.group(1)
+              c=[x.strip() for x in ln.strip().strip("|").split("|")]
+              if sec and ln.startswith("|") and len(c)>=4 and re.match(r"^[A-C]\d+$",c[0]) and "✅" not in c[2]:
+                  num,title,st,ol=c[:4]; plain=re.sub(r"^\[(.*)\]\(.*\)$",r"\1",title)
+                  w=re.findall(r"[A-Za-z0-9]+",plain.lower()); slug=(num.lower()+"-"+("-" .join(w[:6]) or "article"))[:70]
+                  d=D[sec];os.makedirs(d,exist_ok=True);p=f"{d}/{slug}.md"
+                  if not os.path.exists(p):
+                      open(p,"w",encoding="utf-8").write(f"# {plain}\n\n> 状态：待完善（{st}）｜序号：{num}｜模型：`gpt-6.3-astra`｜地址：`llai.pro/v1`\n\n## 这篇解决什么\n\n{ol}\n\n## 提纲小节\n\n- 背景与适用人群：待完善\n- 前置准备：待完善\n- 核心步骤：待完善\n- 验证方法：待完善\n- 常见报错：待完善\n\n## 实操步骤\n\n待完善：能复用素材源稿的先搬运改写，统一口径。\n\n【待实操截图】\n\n- 【待实操截图】设置/安装界面\n- 【待实操截图】关键字段填写（Key 打码）\n- 【待实操截图】成功验证结果\n\n## 常见问题\n\n待完善\n\n## 相关教程\n\n- [学习路径提纲](../OUTLINE.md)\n- [主仓](https://github.com/jianghu-coder/chatgpt-guide-zh)\n\n---\n\n> 来啦API：https://llai.pro （注册赠测试额度，起充 1 元，返佣 10%）｜base_url：`https://llai.pro/v1`｜模型：`gpt-6.3-astra`\n")
+                  if not title.startswith("["): c[1]=f"[{plain}]({p})";ln="|"+"|".join(c)+"|"
+              out.append(ln)
+          open("OUTLINE.md","w",encoding="utf-8").write("\n".join(out)+"\n")
+          if os.path.exists("README.md"):
+              r=open("README.md",encoding="utf-8").read()
+              if "OUTLINE.md" not in r: open("README.md","a",encoding="utf-8").write("\n\n## 学习路径提纲\n\n- [OUTLINE.md：完整学习路径提纲与用户待写清单](OUTLINE.md)\n")
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A; git diff --cached --quiet || (git commit -m "docs: 按 OUTLINE 生成占位文件并回链 [skip ci]" && git push)
