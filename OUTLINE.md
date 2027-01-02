@@ -1,6 +1,6 @@
 # codex-api-guide-zh 学习路径提纲（OUTLINE）
 
-> 与主仓 [chatgpt-guide-zh](https://github.com/jianghu-coder/chatgpt-guide-zh/blob/main/OUTLINE.md) 02/05 专题对应：主仓讲总览，本仓深挖 Codex 单意图长尾，标题不重复。模型 `gpt-6.3-astra`，地址 `llai.pro/v1`。状态：✅已发布｜🔄待迁移-源编号（sub2_doc）｜✍️待新写｜📸待实操截图。共 **35 篇**：✅5｜🔄19｜✍️8｜📸3。
+> 与主仓 [chatgpt-guide-zh](https://github.com/jianghu-coder/chatgpt-guide-zh/blob/main/OUTLINE.md) 02/05 专题对应：主仓讲总览，本仓深挖 Codex 单意图长尾，标题不重复。模型 `gpt-6.3-astra`，地址 `llai.pro/v1`。状态：✅已发布｜🔄待迁移-源编号（sub2_doc）｜✍️待新写｜📸待实操截图。共 **35 篇**：✅7｜🔄19｜✍️6｜📸3。
 
 ## A 入门与配置（入门→配置）
 |序号|长尾标题|状态|一句话提纲＋待补|
@@ -30,7 +30,7 @@
 |B9|[Codex 修 Bug 方法论：复现→定位→修复→回归](b-advanced/b9-codex-bug.md)|🔄待迁移-csdn22|方法论迁移；待补：绿灯截图|
 |B10|[Codex 额度账本：Token 消耗与省钱设置](b-advanced/b10-codex-token.md)|🔄待迁移-csdn28|计费解读；待补：用量截图|
 |B11|[gpt-6.3-astra 在 Codex 里实测：速度与效果记录](b-advanced/b11-gpt-6-3-astra-codex.md)|🔄待迁移-csdn06|实测数据；待补：最新实测图|
-|B12|[Codex 任务提示词模板：目标/文件/约束/验收四段式](b-advanced/b12-codex.md)|✍️待新写|模板原创；待补：对照例|
+|B12|[Codex 任务提示词模板：目标/文件/约束/验收四段式](b-advanced/b12-codex.md)|✅已发布|模板原创；待补：对照例|
 |B13|[Codex + Git：让 AI 开分支、写 commit、提 PR](b-advanced/b13-codex-git-ai-commit-pr.md)|✍️待新写|协作流程；待补：PR 截图|
 |B14|[Codex MCP/Skills/Plugins 在 Codex 里怎么装](b-advanced/b14-codex-mcp-skills-plugins-codex.md)|✍️待新写|扩展入口总览，链主仓 08-10；待补：配置截图|
 |B15|[Codex 自动化：非交互模式与脚本调用](b-advanced/b15-codex.md)|✍️待新写|exec 模式示例；待补：脚本运行截图|
@@ -44,10 +44,10 @@
 |C4|[Codex 频繁 429 的五种原因与解决顺序](c-troubleshooting/c4-codex-429.md)|🔄待迁移-csdn07|深挖版；待补：429 截图|
 |C5|[Codex 连不上 API：网络/代理/SSL 分层排查](c-troubleshooting/c5-codex-api-ssl.md)|🔄待迁移-csdn10|诊断命令；待补：curl 截图|
 |C6|[Codex 变笨了？降智自测与模型核验方法](c-troubleshooting/c6-codex.md)|🔄待迁移-csdn47|检测题；待补：结果截图|
-|C7|[Codex 401/403 排查：Key 与权限问题定位](c-troubleshooting/c7-codex-401-403-key.md)|✍️待新写|排查清单；待补：报错截图|
+|C7|[Codex 401/403 排查：Key 与权限问题定位](c-troubleshooting/c7-codex-401-403-key.md)|✅已发布|排查清单；待补：报错截图|
 |C8|[Codex 启动失败/闪退排查：配置损坏修复](c-troubleshooting/c8-codex.md)|✍️待新写|修复步骤；待补：日志截图|
 |C9|[Codex 改乱代码怎么恢复：Git 回滚与备份策略](c-troubleshooting/c9-codex-git.md)|✍️待新写|恢复流程；待补：回滚截图|
 |C10|[Codex 升级后配置失效：版本迁移检查表](c-troubleshooting/c10-codex.md)|✍️待新写|迁移清单；待补：版本号截图|
 
 ## 用户待写 / 待实操汇总
-> ✍️待新写 8 篇：B12、B13、B14、B15、C7、C8、C9、C10。📸待实操截图 3 篇：A8、A9、A10（每篇补安装/设置/验证三图，Key 打码）。🔄待迁移 19 篇按源编号取稿，统一 gpt-6.3-astra 与 llai.pro/v1。
+> ✍️待新写 6 篇：B13、B14、B15、C8、C9、C10。📸待实操截图 3 篇：A8、A9、A10（每篇补安装/设置/验证三图，Key 打码）。🔄待迁移 19 篇按源编号取稿，统一 gpt-6.3-astra 与 llai.pro/v1。
