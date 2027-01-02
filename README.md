@@ -11,6 +11,8 @@
 | 接入 | [03 Codex 自定义 API 接入](docs/03-codex-custom-api.md) | 换 base_url、用第三方 Key、切模型 |
 | 报错 | [04 Codex 429 报错排查](docs/04-codex-429-error.md) | rate limit、额度、并发与重试 |
 | 报错 | [05 model_not_found 排查](docs/05-model-not-found.md) | 模型名写错、分组无权限、缓存旧配置 |
+| 进阶 | [B12 Codex 任务提示词模板：目标/文件/约束/验收四段式](b-advanced/b12-codex.md) | 任务怎么写才不翻车 ✅已发布 |
+| 报错 | [C7 Codex 401/403 排查：Key 与权限问题定位](c-troubleshooting/c7-codex-401-403-key.md) | 401/403 先查 Key 还是权限 ✅已发布 |
 
 ## 快速开始（30 秒版）
 
